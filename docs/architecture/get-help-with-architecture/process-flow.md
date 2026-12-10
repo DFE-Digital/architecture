@@ -2,11 +2,11 @@
 
 > Prototype recovered from the retired DfE Architecture site (originally `profession/get-help-with-architecture-flow`, last reviewed 2023-02-15).
 > It shows the steps involved in securing architecture support for a project, and was intended to be tested with the actors involved and then refined.
-> Comments to the architecture profession mailbox: architecture.profession@education.gov.uk
+> Comments to the architecture profession mailbox: <architecture.profession@education.gov.uk>
 
 ```mermaid
 graph TD
-    A(fa:fa-user Requestor) -->|Define the need and raise| B(fa:fa-handshake DDaT Business Partner)
+    A(fa:fa-user Requestor) -->|Define the need and raise| B(fa:fa-handshake DDT Request)
     B --> C{Is this an architecture need?}
     C -.-> |Seek advice| D(fa:fa-users Profession)
     D -.-> C
@@ -14,7 +14,7 @@ graph TD
     C --> |Yes|E{Portfolio fit?}
     E --> |Yes: small request| F(fa:fa-briefcase Portfolio)
     E --> |Yes: large request, raise canvas| G(fa:fa-road Roadmap)
-    E --> |No: raise for emergency triage| H(fa:fa-exclamation-triangle Emergency Triage)
+    E --> |No: raise for demand triage| H(fa:fa-exclamation-triangle Demand Triage)
     F --> |Confirm support, agree SoW| A
     G --> I{Prioritised?}
     I --> |Yes| F
@@ -28,5 +28,5 @@ graph TD
 
 ## Useful links
 
-- [DDaT Business Partners](https://educationgovuk.sharepoint.com/sites/lvewp00038/SitePages/DDaT-Business-Partners.aspx)
+- [DDT Requests](https://educationgovuk.sharepoint.com/:u:/r/sites/lvewp00259/SitePages/Get-help-with-DDT-tasks-and-projects.aspx)
 - [Architecture guidance](https://deliver-good-services.education.gov.uk/collection/architecture)

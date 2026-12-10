@@ -6,7 +6,7 @@
 2. Set `status: proposed`, fill in the template and open a pull request.
 3. Discuss on the pull request. When agreed, set `status: accepted` and merge.
 4. Never edit the substance of an accepted ADR. Supersede it with a new ADR and update the old one's status to `superseded by ADR-NNNN`.
-5. Add the ADR to the index in [`docs/adr/README.md`](docs/adr/README.md).
+5. Run `python .github/scripts/adr_index.py` to update the index in [`docs/adr/README.md`](docs/adr/README.md). CI checks it is up to date.
 
 ## Other architecture docs
 
