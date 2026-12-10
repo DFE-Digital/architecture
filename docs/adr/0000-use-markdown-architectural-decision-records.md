@@ -38,4 +38,4 @@ The `docs.yml` workflow fails a pull request if the ADR index is out of date (`p
 2. Run `python .github/scripts/adr_index.py` and commit the updated index with the ADR.
 3. Open a pull request and discuss it there.
 4. Before merging, set `status: accepted` and the final date, then regenerate the index.
-5. Never change the substance of an accepted ADR. Supersede it with a new ADR, set the old status to `superseded by ADR-NNNN`, and regenerate the index.
+5. Never change the substance of an accepted ADR. Supersede it with a new ADR that has `supersedes: ADR-NNNN` in its front matter, set the old status to `superseded by ADR-MMMM`, and regenerate the index. CI checks the links in both directions.
