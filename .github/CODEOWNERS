@@ -1,1 +1,5 @@
+# Default reviewer for all changes
 * @luke-slowen
+
+# Uncomment to request the architecture team for ADR changes (last matching line wins)
+# /docs/adr/ @DFE-Digital/architecture
