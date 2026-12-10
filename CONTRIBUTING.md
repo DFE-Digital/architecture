@@ -2,7 +2,7 @@
 
 ## ADR or standard?
 
-Published standards live at <https://standards.education.gov.uk/standards> (IDs like DDTS-82). This repo holds ADRs, not standards.
+This repo holds ADRs, not standards. Published standards live at <https://standards.education.gov.uk/standards>.
 
 | | Standard | ADR |
 |---|---|---|
@@ -38,4 +38,4 @@ Avoid binary Office files; prefer text formats that review well in a pull reques
 
 ## Issues
 
-Issues are used by the DfE Architecture Community project. Please don't close or repurpose them as part of docs changes.
+Issues are used by the [DfE Architecture Community project](https://github.com/orgs/DFE-Digital/projects/115). Please don't close or repurpose them as part of docs changes.
