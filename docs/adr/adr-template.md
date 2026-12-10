@@ -51,4 +51,6 @@ Chosen option: "{title of option 1}", because {justification}.
 
 ## More Information
 
-{Links to related ADRs, standards, issues or other evidence.}
+{Links to related ADRs, issues or other evidence.}
+
+Related standards: {link each by ID, for example [DDTS-82](https://standards.education.gov.uk/standards), or "None". Link to standards rather than restating their requirements.}

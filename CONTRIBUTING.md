@@ -1,5 +1,28 @@
 # Contributing
 
+## ADR or standard?
+
+Published standards live at <https://standards.education.gov.uk/standards> (IDs like DDTS-82). This repo holds ADRs, not standards.
+
+| | Standard | ADR |
+|---|---|---|
+| Answers | What must teams do or use? | Why did we choose this, over what, and what follows? |
+| Nature | A maintained rule with an owner and ID | A point-in-time decision record |
+| Changes | Edited as the rule changes | Immutable once accepted; superseded by a new ADR |
+| Contains | Requirements, scope, exceptions | Context, options, trade-offs, consequences |
+
+Rule of thumb: if teams must comply with it, it's a standard. If the reasoning is worth keeping, write an ADR. The two coexist: the standard states the rule and the ADR records why.
+
+Write an ADR for:
+
+- the reasoning behind an existing standard
+- a decision with real trade-offs between options
+- an approved exception to a standard, with an expiry or review date
+- a strategic or directional choice that isn't yet a rule
+- a decision that comes before a standard (the standard can follow)
+
+Don't copy requirements into an ADR. Link to the standard by ID in **More Information**, and ask the standard's owner to link back to the ADR.
+
 ## Proposing an ADR
 
 1. Copy [`docs/adr/adr-template.md`](docs/adr/adr-template.md) to `docs/adr/NNNN-short-title.md`, using the next free number.
