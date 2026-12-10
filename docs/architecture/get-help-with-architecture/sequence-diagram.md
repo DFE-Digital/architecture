@@ -2,7 +2,7 @@
 
 > Prototype recovered from the retired DfE Architecture site (originally `profession/get-help-with-architecture-sequence`, last reviewed 2023-02-15).
 > It shows the steps involved in securing architecture support for a project, and was intended to be tested with the actors involved and then refined.
-> Comments to the architecture profession mailbox: architecture.profession@education.gov.uk
+> Comments to the architecture profession mailbox: <architecture.profession@education.gov.uk>
 
 ```mermaid
 sequenceDiagram
