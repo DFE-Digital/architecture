@@ -1,0 +1,7 @@
+config:
+  default: true
+  MD013: false # line length
+  MD033: false # inline HTML
+  MD041: false # first line heading (ADRs start with front matter)
+  MD024:
+    siblings_only: true
