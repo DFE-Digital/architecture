@@ -1,44 +1,12 @@
 title: DfE Architecture
-
 permalink: pretty
 
 plugins:
   - jekyll-redirect-from
 
-header_links:
-  GitHub: https://github.com/DFE-Digital/architecture
-
-footer_links:
-  Accessibility: https://dfe-digital.github.io/architecture/accessibility
-
-defaults:
-  -
-    scope:
-      path: "principles"
-    values:
-      principle: true
-  -
-    scope:
-      path: "standards"
-    values:
-      standard: true
-  -
-    scope:
-      path: "patterns"
-    values:
-      pattern: true
-  -
-    scope:
-      path: "components"
-    values:
-      component: true
-  -
-    scope:
-      path: "repositories"
-    values:
-      repository: true
-  -
-    scope:
-      path: "capability"
-    values:
-      capability: true
+# Pages only serves the redirect stubs; repository docs are not published.
+exclude:
+  - docs
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE
