@@ -1,0 +1,60 @@
+---
+permalink: /404.html
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DfE Architecture guidance has moved</title>
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var guides = "https://deliver-good-services.education.gov.uk/guides/";
+      var fallback = "https://deliver-good-services.education.gov.uk/collection/architecture";
+
+      // Old path (without the /architecture base, trailing slash or extension) -> new URL
+      var redirects = {
+        "principles/business-architecture-principles": guides + "business-architecture-principles",
+        "principles/data-architecture-principles": guides + "data-architecture-principles",
+        "principles/enterprise-architecture-principles": guides + "enterprise-architecture-principles",
+        "principles/identity-principles": guides + "identity-principles",
+        "patterns/infrastructure-patterns": guides + "architecture-patterns",
+        "patterns/integration-patterns": guides + "architecture-patterns",
+        "patterns/requirement-patterns": guides + "architecture-patterns",
+        "patterns/security-patterns": guides + "architecture-patterns",
+        "profession/architecture-community": guides + "architecture-community",
+        "profession/architecture-profession": guides + "architecture-profession",
+        "profession/architecture-roles": guides + "architecture-roles",
+        "profession/business-architecture": guides + "business-architecture",
+        "profession/architecture-capability-framework": guides + "architecture-profession#architecture-capability-framework",
+        "standards/architecture-documentation": guides + "architecture-documentation",
+        "standards/business-architecture": guides + "business-architecture",
+        "standards/common-definitions": guides + "common-definitions",
+        "standards/technical-standards": "https://deliver-good-services.education.gov.uk/standards",
+        "governance/technical-governance": guides + "architecture-governance-and-assurance",
+        "governance/design-governance": guides + "architecture-governance-and-assurance",
+        "common-components": guides + "common-components",
+        "reference/dfe-target-architecture": guides + "dfe-target-architecture"
+      };
+
+      var path = window.location.pathname
+        .toLowerCase()
+        .replace(/^\/architecture(\/|$)/, "")
+        .replace(/^\/+|\/+$/g, "")
+        .replace(/\.(html|md)$/, "")
+        .replace(/\/index$/, "");
+
+      window.location.replace(redirects[path] || fallback);
+    })();
+  </script>
+</head>
+<body>
+  <h1>DfE Architecture has moved</h1>
+  <noscript>
+    <p>
+      The architecture guidance is now at
+      <a href="https://deliver-good-services.education.gov.uk/collection/architecture">Deliver good services: Architecture</a>.
+    </p>
+  </noscript>
+</body>
+</html>
