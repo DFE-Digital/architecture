@@ -1,5 +1,6 @@
 ---
 status: "proposed"
+supersedes: {ADR-NNNN, only if this replaces an earlier ADR; otherwise delete this line}
 date: {YYYY-MM-DD when the decision was last updated}
 decision-makers: {list everyone involved in the decision}
 consulted: {list everyone whose opinions are sought}
