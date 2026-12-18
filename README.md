@@ -12,7 +12,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an ADR.
 
 The architecture guidance that used to be published from this repository has moved to
 [Deliver good services: Architecture](https://deliver-good-services.education.gov.uk/collection/architecture). 
-Page redirects are in place using [`_config.yml`](_config.yml).
+Page redirects are in place via a custom [`404 page`](404.html).
 
 The previous Jekyll site is preserved at the `architecture-site-final` tag and the
 `archive/architecture-site-final` branch.
